@@ -1,0 +1,89 @@
+{
+  "XGBoost (lexical)": {
+    "Accuracy": {
+      "mean": 0.9487,
+      "std": 0.0105
+    },
+    "Precision": {
+      "mean": 0.9654,
+      "std": 0.0342
+    },
+    "Recall": {
+      "mean": 0.9302,
+      "std": 0.0217
+    },
+    "F1": {
+      "mean": 0.9469,
+      "std": 0.0102
+    },
+    "ROC_AUC": {
+      "mean": 0.9687,
+      "std": 0.016
+    }
+  },
+  "XGBoost (hybrid)": {
+    "Accuracy": {
+      "mean": 0.9487,
+      "std": 0.0148
+    },
+    "Precision": {
+      "mean": 0.9693,
+      "std": 0.0386
+    },
+    "Recall": {
+      "mean": 0.9267,
+      "std": 0.0195
+    },
+    "F1": {
+      "mean": 0.9469,
+      "std": 0.0134
+    },
+    "ROC_AUC": {
+      "mean": 0.9706,
+      "std": 0.0077
+    }
+  },
+  "Random Forest (hybrid)": {
+    "Accuracy": {
+      "mean": 0.9624,
+      "std": 0.0143
+    },
+    "Precision": {
+      "mean": 0.9925,
+      "std": 0.0103
+    },
+    "Recall": {
+      "mean": 0.9302,
+      "std": 0.0217
+    },
+    "F1": {
+      "mean": 0.9603,
+      "std": 0.0156
+    },
+    "ROC_AUC": {
+      "mean": 0.9778,
+      "std": 0.0078
+    }
+  },
+  "mcnemar_hybrid_vs_lexical": {
+    "hybrid_only_correct": 4,
+    "lexical_only_correct": 4,
+    "p_value": 0.7236736098317629
+  },
+  "confusion_matrix_hybrid_xgb_oof": {
+    "labels": [
+      "meşru(0)",
+      "phishing(1)"
+    ],
+    "matrix": [
+      [
+        289,
+        9
+      ],
+      [
+        21,
+        266
+      ]
+    ]
+  }
+}
