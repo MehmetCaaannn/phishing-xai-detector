@@ -363,7 +363,7 @@ with tab3:
     st.caption(
         f"Hibrit ve leksikal XGBoost arasındaki fark McNemar testiyle karşılaştırıldı: "
         f"p = {mc['p_value']:.2f} (anlamlı değil). Veri seti: alan adı düzeyinde, "
-        f"tek kaynaklı ve küçük (585 örnek); sonuçlar bu kısıtlarla okunmalıdır."
+        f"iki açık kaynaklı (OpenPhish ve Tranco) ve küçük (585 örnek); sonuçlar bu kısıtlarla okunmalıdır."
     )
 
     col_bench1, col_bench2 = st.columns(2)
